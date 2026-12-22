@@ -379,7 +379,7 @@ Item {
                     Repeater {
                         model: [
                             { t: "🎨 OmaImage Studio RO", c: "~/.local/bin/omaimage" },
-                            { t: "💻 Ryoku Shell C++20", c: "kitty --title 'Ryoku Shell' -e ~/.local/bin/ryoku-sh" },
+                            { t: "🧭 Centru Unelte FZF", c: "kitty --title 'Ryoku Unelte FZF' -e ~/.local/bin/ryoku-unelte" },
                             { t: "📁 Ryoku Fișiere (Nativ)", c: "kitty --title 'Ryoku Fișiere' -e ~/.local/bin/ryoku-files" },
                             { t: "📺 Proiectare TV Sony", c: "kitty --title 'TV Sony Cast' -e ~/.local/bin/ryoku-tv-cast" },
                             { t: "⚡ Partajare QuickShare", c: "kitty --title 'Ryoku QuickShare' -e ~/.local/bin/ryoku-quickshare" },
